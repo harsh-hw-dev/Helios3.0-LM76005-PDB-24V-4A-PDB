@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "PM5022150MRC"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "PM5022150MRC")
+        (spec "default")
+    )
+)

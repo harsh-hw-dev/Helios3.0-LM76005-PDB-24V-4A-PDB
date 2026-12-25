@@ -1,0 +1,39 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "2215974/1756293/2.50/2/3/1"
+.Creator "SamacSys ECAD Model PM5022-150M-RC"
+.Number "PM5022-150M-RC"
+	..Name "PM5022-150M-RC"
+		...Default
+	..Label "PM5022-150M-RC"
+		...Default
+	..Desc "15 H Unshielded Drum Core, Wirewound Inductor 4.3 A 35mOhm Nonstandard"
+	..RefPrefix "L"
+	..TopCell "PM5022150MRC"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Bourns",	"Text"
+	..Prop "Manufacturer_Part_Number",	"PM5022-150M-RC",	"Text"
+	..Prop "Mouser Part Number",	"542-PM5022-150M-RC",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.com/Search/Refine.aspx?Keyword=542-PM5022-150M-RC",	"Text"
+	..Prop "Arrow Part Number",	"PM5022-150M-RC",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/pm5022-150m-rc/bourns?region=nac",	"Text"
+	..Prop "Description",	"15 H Unshielded Drum Core, Wirewound Inductor 4.3 A 35mOhm Nonstandard",	"Text"
+	..Prop "Datasheet Link",	"https://www.bourns.com/docs/Product-Datasheets/pm5022_series.pdf",	"Text"
+	..Prop "Height",	"6.9",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+	..Symbol	"SamacSys:PM5022-150M-RC"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"1"
+			....PinName	"2"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"

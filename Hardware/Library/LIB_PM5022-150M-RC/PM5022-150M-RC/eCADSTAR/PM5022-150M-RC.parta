@@ -1,0 +1,68 @@
+(Japanese_coding: sjis)
+(function "ECS_2215974"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2024-05-23-04:27:37)
+    (utime 2024-06-25-08:10:18)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "PM5022-150M-RC")
+)
+
+
+(pinAssign "ECS_2215974"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2024-05-23-04:27:37)
+    (utime 2024-06-25-08:10:18)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_2215974")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "PM5022-150M-RC")
+)
+
+
+(part "PM5022-150M-RC"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2024-05-23-04:27:37)
+    (utime 2024-06-25-08:10:18)
+    (packageRef "PM5022-150M-RC")
+    (pinAssignRef "ECS_2215974")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "L")
+    (property "description" "15 H Unshielded Drum Core, Wirewound Inductor 4.3 A 35mOhm Nonstandard")
+    (property "Manufacturer_Name" "Bourns")
+    (property "Manufacturer_Part_Number" "PM5022-150M-RC")
+    (property "Mouser_Part_Number" "542-PM5022-150M-RC")
+    (property "Mouser_Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=542-PM5022-150M-RC")
+    (property "Arrow_Part_Number" "PM5022-150M-RC")
+    (property "Arrow_Price/Stock" "https://www.arrow.com/en/products/pm5022-150m-rc/bourns?region=nac")
+    (property "Datasheet_Link" "https://www.bourns.com/docs/Product-Datasheets/pm5022_series.pdf")
+    (property "compAreaTopHeight" 6.9)
+)
+
+

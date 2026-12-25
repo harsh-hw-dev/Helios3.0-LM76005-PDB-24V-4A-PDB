@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PM5022-150M-RC
+D 15 H Unshielded Drum Core, Wirewound Inductor 4.3 A 35mOhm Nonstandard
+K
+F https://www.bourns.com/docs/Product-Datasheets/pm5022_series.pdf
+$ENDCMP
+#
+#End Doc Library

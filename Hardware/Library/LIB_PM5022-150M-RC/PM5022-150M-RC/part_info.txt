@@ -1,0 +1,9 @@
+Manufacturer=Bourns
+PartNumber=PM5022-150M-RC
+PartCategory=Inductor
+PackageCategory=Other
+PinCount=2
+Version=1.2
+Released=2024-05-23 04:27:37
+Downloaded=2026-12-23 19:44:05
+3D=Y

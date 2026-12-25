@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "PM5022-150M-RC"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2024-05-23-04:27:37)
+    (mountForm default
+        (footprintRef "PM5022150MRC")
+        (spec "System")
+    )
+)

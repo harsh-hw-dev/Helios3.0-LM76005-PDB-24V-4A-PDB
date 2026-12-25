@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'PM5022_150M_RC'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Bourns", "PM5022-150M-RC" (!) = "", "PM5022150MRC", "Other", "542-PM5022-150M-RC", "https://www.mouser.com/Search/Refine.aspx?Keyword=542-PM5022-150M-RC", "PM5022-150M-RC", "https://www.arrow.com/en/products/pm5022-150m-rc/bourns?region=nac", "15 H Unshielded Drum Core, Wirewound Inductor 4.3 A 35mOhm Nonstandard", "https://www.bourns.com/docs/Product-Datasheets/pm5022_series.pdf", "6.9 mm"
+END_PART
+
+END.
